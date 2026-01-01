@@ -1,18 +1,16 @@
 {
-	"name": "sentry-repo",
-	"version": "0.0.0",
-	"private": true,
+	"name": "sentry-repro",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
 	"scripts": {
-		"deploy": "wrangler deploy",
-		"dev": "wrangler dev",
-		"start": "wrangler dev",
-		"test": "vitest",
-		"cf-typegen": "wrangler types"
+		"repro": "wrangler dev -c workers/a/wrangler.jsonc -c workers/b/wrangler.jsonc"
 	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.26.2",
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.8.19",
-		"typescript": "^5.5.2",
-		"vitest": "~3.2.0",
 		"wrangler": "^4.54.0"
 	}
 }
